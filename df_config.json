@@ -1,0 +1,43 @@
+{
+  "rotor": {
+    "port": "COM2",
+    "baud": 1200,
+    "min_az": 0.0,
+    "max_az": 360.0,
+    "step_deg": 5.0,
+    "dwell_sec": 1.5,
+    "settle_sec": 0.5,
+    "antenna_offset": 0.0,
+    "speed_cmd": "",
+    "connection_timeout": 3.0
+  },
+  "sdr": {
+    "base_url": "http://localhost:9901",
+    "ws_url": "ws://localhost:9901/api/v1/spectrum",
+    "frequency_hz": 124000000.0,
+    "bandwidth_hz": 200000.0,
+    "gain_db": 30.0,
+    "squelch_db": -90.0,
+    "fft_size": 2048,
+    "sample_rate": 2400000.0,
+    "api_version": "v1",
+    "power_avg_frames": 10,
+    "power_integration_bw": 0.0
+  },
+  "df": {
+    "num_scan_averages": 1,
+    "peak_threshold_db": 6.0,
+    "auto_scan_on_connect": false,
+    "save_scan_results": true,
+    "results_dir": "scan_results",
+    "export_csv": true
+  },
+  "scheduler_tasks": [],
+  "theme": "dark",
+  "spectrum_update_ms": 50,
+  "waterfall_lines": 200,
+  "polar_show_history": true,
+  "polar_history_count": 5,
+  "log_level": "INFO",
+  "window_geometry": "AdnQywADAAD/////////9wAAB4AAAAP8AAABmgAAAIcAAAaHAAADdAAAAAACAAAAB4AAAAAAAAAAHQAAB38AAAP7"
+}

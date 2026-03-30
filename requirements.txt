@@ -1,0 +1,30 @@
+# DF Signal Finder – Python dependencies
+# Install with:  pip install -r requirements.txt
+
+# GUI framework
+PyQt5>=5.15.0
+
+# Real-time plots (spectrum, waterfall)
+pyqtgraph>=0.13.0
+
+# Serial communication (rotor Rot1Prog)
+pyserial>=3.5
+
+# HTTP requests (SDRconnect REST API)
+requests>=2.28.0
+
+# WebSocket client (SDRconnect streaming spectrum)
+websocket-client>=1.5.0
+
+# Numerical / signal processing
+numpy>=1.24.0
+scipy>=1.10.0
+
+# Task scheduling
+APScheduler>=3.10.0
+
+# Optional: better polar plots (recommended)
+matplotlib>=3.7.0
+
+# Optional: better colormaps in pyqtgraph waterfall
+colorcet>=3.0.0
